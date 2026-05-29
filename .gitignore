@@ -1,0 +1,32 @@
+# Env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Output / logs (per CLAUDE.md)
+outputs/
+logs/
+src/analysis/*.log
+src/analysis/*.json
+
+# IDE / tools
+.vscode/
+.qodo/
+.idea/
+
+# Understand-anything tmp
+.understand-anything/tmp/
+
+# graphify output (generated)
+graphify-out/
+
+# macOS
+.DS_Store
